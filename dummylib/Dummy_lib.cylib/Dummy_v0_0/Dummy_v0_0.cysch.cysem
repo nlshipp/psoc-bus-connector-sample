@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" release="PSoC Creator  4.3" xmlns="http://cypress.com/xsd/cysem">
+  <Instances count="0" />
+  <Signals count="2">
+    <Signal name="inp[31:0]" type="Digital" terminalCount="2">
+      <Terminal name="inp[31:0]" type="Schematic Digital Input" />
+      <Terminal name="outp[31:0]" type="Schematic Digital Output" />
+    </Signal>
+    <Signal name="outp[31:0]" type="Digital" terminalCount="0" />
+  </Signals>
+  <Properties>
+    <Property name="Doc.CompanyAddr1" />
+    <Property name="Doc.CompanyAddr2" />
+    <Property name="Doc.CompanyAddr3" />
+    <Property name="Doc.CompanyName" />
+    <Property name="Doc.SchematicTitle" />
+  </Properties>
+</Document>

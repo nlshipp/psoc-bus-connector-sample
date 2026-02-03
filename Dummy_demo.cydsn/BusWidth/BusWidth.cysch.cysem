@@ -1,0 +1,183 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" release="PSoC Creator  4.3" xmlns="http://cypress.com/xsd/cysem">
+  <Instances count="4">
+    <Instance guid="6e8c8d29-7f3d-4def-9072-390e5de18a5d" name="Dummy_1" component="Dummy_v0_0">
+      <Parameter name="bus_width">
+        <Value>8</Value>
+      </Parameter>
+      <Parameter name="CY_COMMENT">
+        <Value />
+      </Parameter>
+      <Parameter name="CY_CONST_CONFIG">
+        <Value>true</Value>
+      </Parameter>
+      <Parameter name="CY_REMOVE">
+        <Value>false</Value>
+      </Parameter>
+      <Parameter name="CY_SUPPRESS_API_GEN">
+        <Value>false</Value>
+      </Parameter>
+      <Parameter name="INSTANCE_NAME">
+        <Value>Dummy_1</Value>
+      </Parameter>
+    </Instance>
+    <Instance guid="9e0081a0-a617-4feb-b3b9-79ec47b20c86" name="Control_Reg_1" component="CyControlReg_v1_80">
+      <Parameter name="Bit0Mode">
+        <Value>0</Value>
+        <Expression>DirectMode</Expression>
+      </Parameter>
+      <Parameter name="Bit1Mode">
+        <Value>0</Value>
+        <Expression>DirectMode</Expression>
+      </Parameter>
+      <Parameter name="Bit2Mode">
+        <Value>0</Value>
+        <Expression>DirectMode</Expression>
+      </Parameter>
+      <Parameter name="Bit3Mode">
+        <Value>0</Value>
+        <Expression>DirectMode</Expression>
+      </Parameter>
+      <Parameter name="Bit4Mode">
+        <Value>0</Value>
+        <Expression>DirectMode</Expression>
+      </Parameter>
+      <Parameter name="Bit5Mode">
+        <Value>0</Value>
+        <Expression>DirectMode</Expression>
+      </Parameter>
+      <Parameter name="Bit6Mode">
+        <Value>0</Value>
+        <Expression>DirectMode</Expression>
+      </Parameter>
+      <Parameter name="Bit7Mode">
+        <Value>0</Value>
+        <Expression>DirectMode</Expression>
+      </Parameter>
+      <Parameter name="BitValue">
+        <Value>0</Value>
+      </Parameter>
+      <Parameter name="BusDisplay">
+        <Value>true</Value>
+      </Parameter>
+      <Parameter name="CY_COMMENT">
+        <Value />
+      </Parameter>
+      <Parameter name="CY_CONST_CONFIG">
+        <Value>true</Value>
+      </Parameter>
+      <Parameter name="CY_REMOVE">
+        <Value>false</Value>
+      </Parameter>
+      <Parameter name="CY_SUPPRESS_API_GEN">
+        <Value>false</Value>
+      </Parameter>
+      <Parameter name="ExternalReset">
+        <Value>false</Value>
+      </Parameter>
+      <Parameter name="INSTANCE_NAME">
+        <Value>Control_Reg_1</Value>
+      </Parameter>
+      <Parameter name="NumOutputs">
+        <Value>8</Value>
+      </Parameter>
+    </Instance>
+    <Instance guid="a7c5b7d6-c0b8-4895-b1f7-9bcfe62b0124" name="Dummy_3" component="Dummy_v0_0">
+      <Parameter name="bus_width">
+        <Value>4</Value>
+      </Parameter>
+      <Parameter name="CY_COMMENT">
+        <Value />
+      </Parameter>
+      <Parameter name="CY_CONST_CONFIG">
+        <Value>true</Value>
+      </Parameter>
+      <Parameter name="CY_REMOVE">
+        <Value>false</Value>
+      </Parameter>
+      <Parameter name="CY_SUPPRESS_API_GEN">
+        <Value>false</Value>
+      </Parameter>
+      <Parameter name="INSTANCE_NAME">
+        <Value>Dummy_3</Value>
+      </Parameter>
+    </Instance>
+    <Instance guid="d279224b-cd67-4921-8277-7ad4de7130b3" name="Dummy_2" component="Dummy_v0_0">
+      <Parameter name="bus_width">
+        <Value>6</Value>
+      </Parameter>
+      <Parameter name="CY_COMMENT">
+        <Value />
+      </Parameter>
+      <Parameter name="CY_CONST_CONFIG">
+        <Value>true</Value>
+      </Parameter>
+      <Parameter name="CY_REMOVE">
+        <Value>false</Value>
+      </Parameter>
+      <Parameter name="CY_SUPPRESS_API_GEN">
+        <Value>false</Value>
+      </Parameter>
+      <Parameter name="INSTANCE_NAME">
+        <Value>Dummy_2</Value>
+      </Parameter>
+    </Instance>
+  </Instances>
+  <Signals count="14">
+    <Signal name="Net_21[7:0]" type="Digital" terminalCount="4">
+      <Terminal name="Control_Reg_1.control_bus[7:0]" type="Instance Digital Output" />
+      <Terminal name="Dummy_3.inp[3:0]" type="Instance Digital Input" />
+      <Terminal name="Dummy_2.inp[5:0]" type="Instance Digital Input" />
+      <Terminal name="Dummy_1.inp[7:0]" type="Instance Digital Input" />
+    </Signal>
+    <Signal name="Net_86" type="Digital" terminalCount="1">
+      <Terminal name="Control_Reg_1.control_1" type="Instance Digital Output" />
+    </Signal>
+    <Signal name="Net_87" type="Digital" terminalCount="1">
+      <Terminal name="Control_Reg_1.control_2" type="Instance Digital Output" />
+    </Signal>
+    <Signal name="Net_88" type="Digital" terminalCount="1">
+      <Terminal name="Control_Reg_1.control_3" type="Instance Digital Output" />
+    </Signal>
+    <Signal name="Net_89" type="Digital" terminalCount="1">
+      <Terminal name="Control_Reg_1.control_0" type="Instance Digital Output" />
+    </Signal>
+    <Signal name="Net_90" type="Digital" terminalCount="1">
+      <Terminal name="Control_Reg_1.control_4" type="Instance Digital Output" />
+    </Signal>
+    <Signal name="Net_91" type="Digital" terminalCount="1">
+      <Terminal name="Control_Reg_1.control_5" type="Instance Digital Output" />
+    </Signal>
+    <Signal name="Net_92" type="Digital" terminalCount="1">
+      <Terminal name="Control_Reg_1.control_6" type="Instance Digital Output" />
+    </Signal>
+    <Signal name="Net_93" type="Digital" terminalCount="1">
+      <Terminal name="Control_Reg_1.control_7" type="Instance Digital Output" />
+    </Signal>
+    <Signal name="Net_94" type="Digital" terminalCount="1">
+      <Terminal name="Control_Reg_1.clock" type="Instance Digital Input" />
+    </Signal>
+    <Signal name="Net_95" type="Digital" terminalCount="1">
+      <Terminal name="Control_Reg_1.reset" type="Instance Digital Input" />
+    </Signal>
+    <Signal name="out4[3:0]" type="Digital" terminalCount="2">
+      <Terminal name="out4[3:0]" type="Schematic Digital Output" />
+      <Terminal name="Dummy_3.outp[3:0]" type="Instance Digital Output" />
+    </Signal>
+    <Signal name="out6[5:0]" type="Digital" terminalCount="2">
+      <Terminal name="out6[5:0]" type="Schematic Digital Output" />
+      <Terminal name="Dummy_2.outp[5:0]" type="Instance Digital Output" />
+    </Signal>
+    <Signal name="out8[7:0]" type="Digital" terminalCount="2">
+      <Terminal name="out8[7:0]" type="Schematic Digital Output" />
+      <Terminal name="Dummy_1.outp[7:0]" type="Instance Digital Output" />
+    </Signal>
+  </Signals>
+  <Properties>
+    <Property name="Doc.CompanyAddr1" />
+    <Property name="Doc.CompanyAddr2" />
+    <Property name="Doc.CompanyAddr3" />
+    <Property name="Doc.CompanyName" />
+    <Property name="Doc.SchematicTitle" />
+  </Properties>
+</Document>

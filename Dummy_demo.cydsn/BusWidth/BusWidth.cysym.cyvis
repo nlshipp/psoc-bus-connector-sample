@@ -1,0 +1,191 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" release="PSoC Creator  4.3" xmlns="http://cypress.com/xsd/cyvis">
+  <Page index="0" name="" enabled="true" shapeCount="15">
+    <Rectangle shapeName="Shape_1" zorder="0">
+      <Location x="-36" y="-18" />
+      <Size width="72" height="12" />
+      <Outline dashStyle="Solid" startCap="Flat" endCap="Flat" lineJoin="Miter" weight="1">
+        <SolidBrush color="0, 0, 0" />
+      </Outline>
+      <Fill>
+        <SolidBrush color="255, 255, 255" />
+      </Fill>
+      <VisibilityExpression />
+      <ShapeTags />
+    </Rectangle>
+    <Rectangle shapeName="Shape_2" zorder="1">
+      <Location x="-36" y="-6" />
+      <Size width="72" height="48" />
+      <Outline dashStyle="Solid" startCap="Flat" endCap="Flat" lineJoin="Miter" weight="1">
+        <SolidBrush color="0, 0, 0" />
+      </Outline>
+      <Fill>
+        <SolidBrush color="220, 220, 220" />
+      </Fill>
+      <VisibilityExpression />
+      <ShapeTags />
+    </Rectangle>
+    <Annotation shapeName="Shape_3" zorder="2">
+      <Location x="-36" y="-18" />
+      <Size width="72" height="12" />
+      <Text>BusWidth</Text>
+      <Vertical value="false" />
+      <Fill>
+        <SolidBrush color="0, 0, 0" />
+      </Fill>
+      <Font value="Microsoft Sans Serif, 10pt" />
+      <TextAlignment value="MiddleCenter" />
+      <VisibilityExpression />
+      <ShapeTags />
+    </Annotation>
+    <Annotation shapeName="Shape_4" zorder="3">
+      <Location x="36" y="-18" />
+      <Text>BusWidth_N</Text>
+      <Vertical value="false" />
+      <Expression>`=$INSTANCE_NAME`</Expression>
+      <Fill>
+        <SolidBrush color="0, 0, 0" />
+      </Fill>
+      <Font value="Microsoft Sans Serif, 10pt" />
+      <TextAlignment value="BottomRight" />
+      <VisibilityExpression />
+      <ShapeTags />
+    </Annotation>
+    <Terminal shapeName="Shape_5" zorder="4" name="out8[7:0]" type="Symbol Digital Output">
+      <Location x="42" y="6" />
+      <ShowLabel value="true" />
+      <ShowWireGuide value="true" />
+      <VisibilityExpression>$out_width==8</VisibilityExpression>
+      <ShapeTags />
+      <MustConnectionIfVisible>false</MustConnectionIfVisible>
+      <IsBuriedPin>false</IsBuriedPin>
+      <DefaultExpression />
+      <Annotation zorder="5">
+        <Location x="36" y="6" />
+        <Text>out8[7:0]</Text>
+        <Vertical value="false" />
+        <TextAlignment value="MiddleRight" />
+      </Annotation>
+    </Terminal>
+    <Terminal shapeName="Shape_6" zorder="6" name="out6[5:0]" type="Symbol Digital Output">
+      <Location x="42" y="18" />
+      <ShowLabel value="true" />
+      <ShowWireGuide value="true" />
+      <VisibilityExpression>$out_width==6</VisibilityExpression>
+      <ShapeTags />
+      <MustConnectionIfVisible>false</MustConnectionIfVisible>
+      <IsBuriedPin>false</IsBuriedPin>
+      <DefaultExpression />
+      <Annotation zorder="7">
+        <Location x="36" y="18" />
+        <Text>out6[5:0]</Text>
+        <Vertical value="false" />
+        <TextAlignment value="MiddleRight" />
+      </Annotation>
+    </Terminal>
+    <Terminal shapeName="Shape_7" zorder="8" name="out4[3:0]" type="Symbol Digital Output">
+      <Location x="42" y="30" />
+      <ShowLabel value="true" />
+      <ShowWireGuide value="true" />
+      <VisibilityExpression>$out_width==4</VisibilityExpression>
+      <ShapeTags />
+      <MustConnectionIfVisible>false</MustConnectionIfVisible>
+      <IsBuriedPin>false</IsBuriedPin>
+      <DefaultExpression />
+      <Annotation zorder="9">
+        <Location x="36" y="30" />
+        <Text>out4[3:0]</Text>
+        <Vertical value="false" />
+        <TextAlignment value="MiddleRight" />
+      </Annotation>
+    </Terminal>
+    <Annotation shapeName="Shape_8" zorder="10">
+      <Location x="36" y="42" />
+      <Text>out_width=8</Text>
+      <Vertical value="false" />
+      <Expression>out_width=`=$out_width`</Expression>
+      <Fill>
+        <SolidBrush color="0, 0, 0" />
+      </Fill>
+      <Font value="Microsoft Sans Serif, 10pt" />
+      <TextAlignment value="TopRight" />
+      <VisibilityExpression />
+      <ShapeTags />
+    </Annotation>
+    <Annotation shapeName="Shape_9" zorder="11">
+      <Location x="60" y="-18" />
+      <Text>Visibility Expression</Text>
+      <Vertical value="false" />
+      <Fill>
+        <SolidBrush color="0, 0, 255" />
+      </Fill>
+      <Font value="Microsoft Sans Serif, 8pt" />
+      <TextAlignment value="TopLeft" />
+      <VisibilityExpression>false</VisibilityExpression>
+      <ShapeTags />
+    </Annotation>
+    <Annotation shapeName="Shape_10" zorder="12">
+      <Location x="78" y="0" />
+      <Text>$out_width==8</Text>
+      <Vertical value="false" />
+      <Fill>
+        <SolidBrush color="0, 0, 255" />
+      </Fill>
+      <Font value="Microsoft Sans Serif, 8pt" />
+      <TextAlignment value="TopLeft" />
+      <VisibilityExpression>false</VisibilityExpression>
+      <ShapeTags />
+    </Annotation>
+    <Annotation shapeName="Shape_11" zorder="13">
+      <Location x="78" y="12" />
+      <Text>$out_width==6</Text>
+      <Vertical value="false" />
+      <Fill>
+        <SolidBrush color="0, 0, 255" />
+      </Fill>
+      <Font value="Microsoft Sans Serif, 8pt" />
+      <TextAlignment value="TopLeft" />
+      <VisibilityExpression>false</VisibilityExpression>
+      <ShapeTags />
+    </Annotation>
+    <Annotation shapeName="Shape_12" zorder="14">
+      <Location x="78" y="24" />
+      <Text>$out_width==4</Text>
+      <Vertical value="false" />
+      <Fill>
+        <SolidBrush color="0, 0, 255" />
+      </Fill>
+      <Font value="Microsoft Sans Serif, 8pt" />
+      <TextAlignment value="TopLeft" />
+      <VisibilityExpression>false</VisibilityExpression>
+      <ShapeTags />
+    </Annotation>
+    <Line shapeName="Shape_13" zorder="15">
+      <Point x="72" y="6" />
+      <Point x="60" y="6" />
+      <Outline dashStyle="Solid" startCap="Flat" endCap="ArrowAnchor" lineJoin="Miter" weight="3">
+        <SolidBrush color="0, 0, 255" />
+      </Outline>
+      <VisibilityExpression>false</VisibilityExpression>
+      <ShapeTags />
+    </Line>
+    <Line shapeName="Shape_14" zorder="16">
+      <Point x="72" y="18" />
+      <Point x="60" y="18" />
+      <Outline dashStyle="Solid" startCap="Flat" endCap="ArrowAnchor" lineJoin="Miter" weight="3">
+        <SolidBrush color="0, 0, 255" />
+      </Outline>
+      <VisibilityExpression>false</VisibilityExpression>
+      <ShapeTags />
+    </Line>
+    <Line shapeName="Shape_15" zorder="17">
+      <Point x="72" y="30" />
+      <Point x="60" y="30" />
+      <Outline dashStyle="Solid" startCap="Flat" endCap="ArrowAnchor" lineJoin="Miter" weight="3">
+        <SolidBrush color="0, 0, 255" />
+      </Outline>
+      <VisibilityExpression>false</VisibilityExpression>
+      <ShapeTags />
+    </Line>
+  </Page>
+</Document>

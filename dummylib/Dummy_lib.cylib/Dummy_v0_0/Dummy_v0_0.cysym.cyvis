@@ -1,0 +1,83 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" release="PSoC Creator  4.3" xmlns="http://cypress.com/xsd/cyvis">
+  <Page index="0" name="" enabled="true" shapeCount="7">
+    <Terminal shapeName="Shape_6" zorder="1" name="inp[0:0]" type="Symbol Digital Input">
+      <Location x="-6" y="0" />
+      <ShowLabel value="false" />
+      <ShowWireGuide value="true" />
+      <VisibilityExpression />
+      <ShapeTags />
+      <MustConnectionIfVisible>true</MustConnectionIfVisible>
+      <IsBuriedPin>false</IsBuriedPin>
+      <DefaultExpression />
+    </Terminal>
+    <Terminal shapeName="Shape_7" zorder="3" name="outp[0:0]" type="Symbol Digital Output">
+      <Location x="6" y="0" />
+      <ShowLabel value="false" />
+      <ShowWireGuide value="true" />
+      <VisibilityExpression />
+      <ShapeTags />
+      <MustConnectionIfVisible>false</MustConnectionIfVisible>
+      <IsBuriedPin>false</IsBuriedPin>
+      <DefaultExpression />
+    </Terminal>
+    <Line shapeName="Shape_11" zorder="6">
+      <Point x="-2" y="-3" />
+      <Point x="-5" y="3" />
+      <Outline dashStyle="Solid" startCap="Flat" endCap="Flat" lineJoin="Miter" weight="0">
+        <SolidBrush color="0, 0, 0" />
+      </Outline>
+      <VisibilityExpression />
+      <ShapeTags />
+    </Line>
+    <Annotation shapeName="Shape_16" zorder="7">
+      <Location x="-9" y="0" />
+      <Text>inp</Text>
+      <Vertical value="false" />
+      <Fill>
+        <SolidBrush color="128, 128, 128" />
+      </Fill>
+      <Font value="Microsoft Sans Serif, 4pt" />
+      <TextAlignment value="TopRight" />
+      <VisibilityExpression>0</VisibilityExpression>
+      <ShapeTags />
+    </Annotation>
+    <Annotation shapeName="Shape_17" zorder="8">
+      <Location x="9" y="0" />
+      <Text>outp</Text>
+      <Vertical value="false" />
+      <Fill>
+        <SolidBrush color="128, 128, 128" />
+      </Fill>
+      <Font value="Microsoft Sans Serif, 4pt" />
+      <TextAlignment value="TopLeft" />
+      <VisibilityExpression>0</VisibilityExpression>
+      <ShapeTags />
+    </Annotation>
+    <Rectangle shapeName="Shape_62" zorder="0">
+      <Location x="-5" y="-6" />
+      <Size width="10" height="9" />
+      <Outline dashStyle="Solid" startCap="Flat" endCap="Flat" lineJoin="Miter" weight="2">
+        <SolidBrush color="255, 255, 128" />
+      </Outline>
+      <Fill>
+        <SolidBrush color="255, 255, 128" />
+      </Fill>
+      <VisibilityExpression />
+      <ShapeTags />
+    </Rectangle>
+    <Annotation shapeName="Shape_67" zorder="5">
+      <Location x="0.25" y="-1.4" />
+      <Text>8</Text>
+      <Vertical value="false" />
+      <Expression>`=$bus_width`</Expression>
+      <Fill>
+        <SolidBrush color="0, 0, 0" />
+      </Fill>
+      <Font value="Microsoft Sans Serif, 6pt" />
+      <TextAlignment value="BottomCenter" />
+      <VisibilityExpression />
+      <ShapeTags />
+    </Annotation>
+  </Page>
+</Document>

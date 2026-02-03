@@ -1,0 +1,832 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" release="PSoC Creator  4.3" xmlns="http://cypress.com/xsd/cysem">
+  <Instances count="11">
+    <Instance guid="0b421483-cc04-4baf-aab1-60f3a336e5a1" name="Clock_1" component="cy_clock_v2_20">
+      <Parameter name="CheckTolerance">
+        <Value>true</Value>
+      </Parameter>
+      <Parameter name="CY_COMMENT">
+        <Value />
+      </Parameter>
+      <Parameter name="CY_CONST_CONFIG">
+        <Value>true</Value>
+      </Parameter>
+      <Parameter name="CY_REMOVE">
+        <Value>false</Value>
+      </Parameter>
+      <Parameter name="CY_SUPPRESS_API_GEN">
+        <Value>false</Value>
+      </Parameter>
+      <Parameter name="desired_freq">
+        <Value>12</Value>
+      </Parameter>
+      <Parameter name="desired_freq_unit">
+        <Value>6</Value>
+      </Parameter>
+      <Parameter name="divisor">
+        <Value>1</Value>
+      </Parameter>
+      <Parameter name="EnableDigitalDomainOutput">
+        <Value>false</Value>
+      </Parameter>
+      <Parameter name="FractDividerDenominator">
+        <Value>0</Value>
+      </Parameter>
+      <Parameter name="FractDividerNumerator">
+        <Value>0</Value>
+      </Parameter>
+      <Parameter name="FractDividerUsed">
+        <Value>false</Value>
+      </Parameter>
+      <Parameter name="INSTANCE_NAME">
+        <Value>Clock_1</Value>
+      </Parameter>
+      <Parameter name="is_direct">
+        <Value>false</Value>
+      </Parameter>
+      <Parameter name="is_divider">
+        <Value>false</Value>
+      </Parameter>
+      <Parameter name="is_freq">
+        <Value>true</Value>
+      </Parameter>
+      <Parameter name="minus_tolerance">
+        <Value>5</Value>
+      </Parameter>
+      <Parameter name="ph_align_clock_id">
+        <Value />
+      </Parameter>
+      <Parameter name="ph_align_clock_name">
+        <Value />
+      </Parameter>
+      <Parameter name="plus_tolerance">
+        <Value>5</Value>
+      </Parameter>
+      <Parameter name="source_clock_id">
+        <Value />
+      </Parameter>
+      <Parameter name="source_clock_name">
+        <Value />
+      </Parameter>
+      <Parameter name="SyncWithBusClk">
+        <Value>true</Value>
+      </Parameter>
+    </Instance>
+    <Instance guid="35747db7-cd30-4218-ad92-0b28b8eeb3ab" name="Status_Reg_2" component="CyStatusReg_v1_90">
+      <Parameter name="Bit0Mode">
+        <Value>0</Value>
+        <Expression>Transparent</Expression>
+      </Parameter>
+      <Parameter name="Bit1Mode">
+        <Value>0</Value>
+        <Expression>Transparent</Expression>
+      </Parameter>
+      <Parameter name="Bit2Mode">
+        <Value>0</Value>
+        <Expression>Transparent</Expression>
+      </Parameter>
+      <Parameter name="Bit3Mode">
+        <Value>0</Value>
+        <Expression>Transparent</Expression>
+      </Parameter>
+      <Parameter name="Bit4Mode">
+        <Value>0</Value>
+        <Expression>Transparent</Expression>
+      </Parameter>
+      <Parameter name="Bit5Mode">
+        <Value>0</Value>
+        <Expression>Transparent</Expression>
+      </Parameter>
+      <Parameter name="Bit6Mode">
+        <Value>0</Value>
+        <Expression>Transparent</Expression>
+      </Parameter>
+      <Parameter name="Bit7Mode">
+        <Value>0</Value>
+        <Expression>Transparent</Expression>
+      </Parameter>
+      <Parameter name="BusDisplay">
+        <Value>true</Value>
+      </Parameter>
+      <Parameter name="CY_COMMENT">
+        <Value />
+      </Parameter>
+      <Parameter name="CY_CONST_CONFIG">
+        <Value>true</Value>
+      </Parameter>
+      <Parameter name="CY_REMOVE">
+        <Value>false</Value>
+      </Parameter>
+      <Parameter name="CY_SUPPRESS_API_GEN">
+        <Value>false</Value>
+      </Parameter>
+      <Parameter name="INSTANCE_NAME">
+        <Value>Status_Reg_2</Value>
+      </Parameter>
+      <Parameter name="Interrupt">
+        <Value>false</Value>
+      </Parameter>
+      <Parameter name="MaskValue">
+        <Value>0</Value>
+      </Parameter>
+      <Parameter name="NumInputs">
+        <Value>1</Value>
+      </Parameter>
+    </Instance>
+    <Instance guid="35a10f86-2fe7-413e-a6f3-167ae3acd1e7" name="Dummy_2" component="Dummy_v0_0">
+      <Parameter name="bus_width">
+        <Value>1</Value>
+      </Parameter>
+      <Parameter name="CY_COMMENT">
+        <Value />
+      </Parameter>
+      <Parameter name="CY_CONST_CONFIG">
+        <Value>true</Value>
+      </Parameter>
+      <Parameter name="CY_REMOVE">
+        <Value>false</Value>
+      </Parameter>
+      <Parameter name="CY_SUPPRESS_API_GEN">
+        <Value>false</Value>
+      </Parameter>
+      <Parameter name="INSTANCE_NAME">
+        <Value>Dummy_2</Value>
+      </Parameter>
+    </Instance>
+    <Instance guid="3ea5a3d2-af30-41c6-bd05-54a6a8efc75a" name="Control_Reg_2" component="CyControlReg_v1_80">
+      <Parameter name="Bit0Mode">
+        <Value>0</Value>
+        <Expression>DirectMode</Expression>
+      </Parameter>
+      <Parameter name="Bit1Mode">
+        <Value>0</Value>
+        <Expression>DirectMode</Expression>
+      </Parameter>
+      <Parameter name="Bit2Mode">
+        <Value>0</Value>
+        <Expression>DirectMode</Expression>
+      </Parameter>
+      <Parameter name="Bit3Mode">
+        <Value>0</Value>
+        <Expression>DirectMode</Expression>
+      </Parameter>
+      <Parameter name="Bit4Mode">
+        <Value>0</Value>
+        <Expression>DirectMode</Expression>
+      </Parameter>
+      <Parameter name="Bit5Mode">
+        <Value>0</Value>
+        <Expression>DirectMode</Expression>
+      </Parameter>
+      <Parameter name="Bit6Mode">
+        <Value>0</Value>
+        <Expression>DirectMode</Expression>
+      </Parameter>
+      <Parameter name="Bit7Mode">
+        <Value>0</Value>
+        <Expression>DirectMode</Expression>
+      </Parameter>
+      <Parameter name="BitValue">
+        <Value>0</Value>
+      </Parameter>
+      <Parameter name="BusDisplay">
+        <Value>true</Value>
+      </Parameter>
+      <Parameter name="CY_COMMENT">
+        <Value />
+      </Parameter>
+      <Parameter name="CY_CONST_CONFIG">
+        <Value>true</Value>
+      </Parameter>
+      <Parameter name="CY_REMOVE">
+        <Value>false</Value>
+      </Parameter>
+      <Parameter name="CY_SUPPRESS_API_GEN">
+        <Value>false</Value>
+      </Parameter>
+      <Parameter name="ExternalReset">
+        <Value>false</Value>
+      </Parameter>
+      <Parameter name="INSTANCE_NAME">
+        <Value>Control_Reg_2</Value>
+      </Parameter>
+      <Parameter name="NumOutputs">
+        <Value>8</Value>
+      </Parameter>
+    </Instance>
+    <Instance guid="48d179c6-2888-4e26-bc4e-bafdc3dc5579" name="Control_Reg_1" component="CyControlReg_v1_80">
+      <Parameter name="Bit0Mode">
+        <Value>0</Value>
+        <Expression>DirectMode</Expression>
+      </Parameter>
+      <Parameter name="Bit1Mode">
+        <Value>0</Value>
+        <Expression>DirectMode</Expression>
+      </Parameter>
+      <Parameter name="Bit2Mode">
+        <Value>0</Value>
+        <Expression>DirectMode</Expression>
+      </Parameter>
+      <Parameter name="Bit3Mode">
+        <Value>0</Value>
+        <Expression>DirectMode</Expression>
+      </Parameter>
+      <Parameter name="Bit4Mode">
+        <Value>0</Value>
+        <Expression>DirectMode</Expression>
+      </Parameter>
+      <Parameter name="Bit5Mode">
+        <Value>0</Value>
+        <Expression>DirectMode</Expression>
+      </Parameter>
+      <Parameter name="Bit6Mode">
+        <Value>0</Value>
+        <Expression>DirectMode</Expression>
+      </Parameter>
+      <Parameter name="Bit7Mode">
+        <Value>0</Value>
+        <Expression>DirectMode</Expression>
+      </Parameter>
+      <Parameter name="BitValue">
+        <Value>0</Value>
+      </Parameter>
+      <Parameter name="BusDisplay">
+        <Value>true</Value>
+      </Parameter>
+      <Parameter name="CY_COMMENT">
+        <Value />
+      </Parameter>
+      <Parameter name="CY_CONST_CONFIG">
+        <Value>true</Value>
+      </Parameter>
+      <Parameter name="CY_REMOVE">
+        <Value>false</Value>
+      </Parameter>
+      <Parameter name="CY_SUPPRESS_API_GEN">
+        <Value>false</Value>
+      </Parameter>
+      <Parameter name="ExternalReset">
+        <Value>false</Value>
+      </Parameter>
+      <Parameter name="INSTANCE_NAME">
+        <Value>Control_Reg_1</Value>
+      </Parameter>
+      <Parameter name="NumOutputs">
+        <Value>8</Value>
+      </Parameter>
+    </Instance>
+    <Instance guid="588bfec8-a972-4201-bafa-c4e621f8fe46" name="BusWidth_1" component="BusWidth">
+      <Parameter name="CY_COMMENT">
+        <Value />
+      </Parameter>
+      <Parameter name="CY_CONST_CONFIG">
+        <Value>true</Value>
+      </Parameter>
+      <Parameter name="CY_REMOVE">
+        <Value>false</Value>
+      </Parameter>
+      <Parameter name="CY_SUPPRESS_API_GEN">
+        <Value>false</Value>
+      </Parameter>
+      <Parameter name="INSTANCE_NAME">
+        <Value>BusWidth_1</Value>
+      </Parameter>
+      <Parameter name="out_width">
+        <Value>6</Value>
+      </Parameter>
+    </Instance>
+    <Instance guid="888a1521-8fe2-47e3-aa2b-bbafdaa3db52" name="Clock_2" component="cy_clock_v2_20">
+      <Parameter name="CheckTolerance">
+        <Value>true</Value>
+      </Parameter>
+      <Parameter name="CY_COMMENT">
+        <Value />
+      </Parameter>
+      <Parameter name="CY_CONST_CONFIG">
+        <Value>true</Value>
+      </Parameter>
+      <Parameter name="CY_REMOVE">
+        <Value>false</Value>
+      </Parameter>
+      <Parameter name="CY_SUPPRESS_API_GEN">
+        <Value>false</Value>
+      </Parameter>
+      <Parameter name="desired_freq">
+        <Value>12</Value>
+      </Parameter>
+      <Parameter name="desired_freq_unit">
+        <Value>6</Value>
+      </Parameter>
+      <Parameter name="divisor">
+        <Value>1</Value>
+      </Parameter>
+      <Parameter name="EnableDigitalDomainOutput">
+        <Value>false</Value>
+      </Parameter>
+      <Parameter name="FractDividerDenominator">
+        <Value>0</Value>
+      </Parameter>
+      <Parameter name="FractDividerNumerator">
+        <Value>0</Value>
+      </Parameter>
+      <Parameter name="FractDividerUsed">
+        <Value>false</Value>
+      </Parameter>
+      <Parameter name="INSTANCE_NAME">
+        <Value>Clock_2</Value>
+      </Parameter>
+      <Parameter name="is_direct">
+        <Value>false</Value>
+      </Parameter>
+      <Parameter name="is_divider">
+        <Value>false</Value>
+      </Parameter>
+      <Parameter name="is_freq">
+        <Value>true</Value>
+      </Parameter>
+      <Parameter name="minus_tolerance">
+        <Value>5</Value>
+      </Parameter>
+      <Parameter name="ph_align_clock_id">
+        <Value />
+      </Parameter>
+      <Parameter name="ph_align_clock_name">
+        <Value />
+      </Parameter>
+      <Parameter name="plus_tolerance">
+        <Value>5</Value>
+      </Parameter>
+      <Parameter name="source_clock_id">
+        <Value />
+      </Parameter>
+      <Parameter name="source_clock_name">
+        <Value />
+      </Parameter>
+      <Parameter name="SyncWithBusClk">
+        <Value>true</Value>
+      </Parameter>
+    </Instance>
+    <Instance guid="8d318d8b-cf7b-4b6b-b02c-ab1c5c49d0ba" name="Pin_1" component="cy_pins_v2_20">
+      <Parameter name="CY_COMMENT">
+        <Value />
+      </Parameter>
+      <Parameter name="CY_CONST_CONFIG">
+        <Value>true</Value>
+      </Parameter>
+      <Parameter name="CY_REMOVE">
+        <Value>false</Value>
+      </Parameter>
+      <Parameter name="CY_SUPPRESS_API_GEN">
+        <Value>false</Value>
+      </Parameter>
+      <Parameter name="DedicatedInterrupts">
+        <Value>0</Value>
+      </Parameter>
+      <Parameter name="DisplayAsBus">
+        <Value>false</Value>
+      </Parameter>
+      <Parameter name="DisplayInputHWConnections">
+        <Value />
+      </Parameter>
+      <Parameter name="DisplayOutputHWConnections">
+        <Value />
+      </Parameter>
+      <Parameter name="DriveCurrents">
+        <Value />
+      </Parameter>
+      <Parameter name="DriveModes">
+        <Value />
+      </Parameter>
+      <Parameter name="HotSwaps">
+        <Value />
+      </Parameter>
+      <Parameter name="HysteresisModes">
+        <Value />
+      </Parameter>
+      <Parameter name="InClkEnableMode">
+        <Value>0</Value>
+      </Parameter>
+      <Parameter name="InitialDriveStates">
+        <Value />
+      </Parameter>
+      <Parameter name="InputBuffersEnabled">
+        <Value />
+      </Parameter>
+      <Parameter name="InputMultipliers">
+        <Value />
+      </Parameter>
+      <Parameter name="InputSyncModes">
+        <Value>0</Value>
+      </Parameter>
+      <Parameter name="InputSyncs">
+        <Value>0</Value>
+      </Parameter>
+      <Parameter name="INSTANCE_NAME">
+        <Value>Pin_1</Value>
+      </Parameter>
+      <Parameter name="InterruptModes">
+        <Value />
+      </Parameter>
+      <Parameter name="InterruptModes_1">
+        <Value />
+      </Parameter>
+      <Parameter name="InterruptModes_2">
+        <Value />
+      </Parameter>
+      <Parameter name="InterruptModes_3">
+        <Value />
+      </Parameter>
+      <Parameter name="InvertInClock">
+        <Value>false</Value>
+      </Parameter>
+      <Parameter name="InvertInClockEn">
+        <Value>false</Value>
+      </Parameter>
+      <Parameter name="InvertInReset">
+        <Value>false</Value>
+      </Parameter>
+      <Parameter name="InvertOutClock">
+        <Value>false</Value>
+      </Parameter>
+      <Parameter name="InvertOutClockEn">
+        <Value>false</Value>
+      </Parameter>
+      <Parameter name="InvertOutReset">
+        <Value>false</Value>
+      </Parameter>
+      <Parameter name="IOVoltages">
+        <Value />
+      </Parameter>
+      <Parameter name="LayoutMode">
+        <Value>2</Value>
+        <Expression>eCONTIGUOUS_NONSPANNING</Expression>
+      </Parameter>
+      <Parameter name="NumPins">
+        <Value>1</Value>
+      </Parameter>
+      <Parameter name="OEResetEnabled">
+        <Value>false</Value>
+      </Parameter>
+      <Parameter name="OESyncs">
+        <Value />
+      </Parameter>
+      <Parameter name="OutClkEnableMode">
+        <Value>0</Value>
+      </Parameter>
+      <Parameter name="OutputClockModes">
+        <Value />
+      </Parameter>
+      <Parameter name="OutputDriveLevels">
+        <Value />
+      </Parameter>
+      <Parameter name="OutputModes">
+        <Value />
+      </Parameter>
+      <Parameter name="OutputMultipliers">
+        <Value />
+      </Parameter>
+      <Parameter name="OutputResetEnabled">
+        <Value>false</Value>
+      </Parameter>
+      <Parameter name="OutputSyncs">
+        <Value />
+      </Parameter>
+      <Parameter name="PaPin">
+        <Value>-1</Value>
+      </Parameter>
+      <Parameter name="PinAliases">
+        <Value />
+      </Parameter>
+      <Parameter name="PinTypes">
+        <Value />
+      </Parameter>
+      <Parameter name="PowerOnResetState">
+        <Value>4</Value>
+        <Expression>eUNSPECIFIED</Expression>
+      </Parameter>
+      <Parameter name="ShowAnnotationTerm">
+        <Value />
+      </Parameter>
+      <Parameter name="ShowInClkEnTerm">
+        <Value>false</Value>
+      </Parameter>
+      <Parameter name="ShowInClkTerm">
+        <Value>false</Value>
+      </Parameter>
+      <Parameter name="ShowInRstTerm">
+        <Value>false</Value>
+      </Parameter>
+      <Parameter name="ShowOutClkEnTerm">
+        <Value>false</Value>
+      </Parameter>
+      <Parameter name="ShowOutClkTerm">
+        <Value>false</Value>
+      </Parameter>
+      <Parameter name="ShowOutRstTerm">
+        <Value>false</Value>
+      </Parameter>
+      <Parameter name="SIOGroups">
+        <Value />
+      </Parameter>
+      <Parameter name="SlewRates">
+        <Value />
+      </Parameter>
+      <Parameter name="TermMode_interrupt">
+        <Value>0</Value>
+      </Parameter>
+      <Parameter name="ThresholdLevels">
+        <Value />
+      </Parameter>
+      <Parameter name="UsePaInClk">
+        <Value>false</Value>
+      </Parameter>
+      <Parameter name="UsePaInClkEn">
+        <Value>false</Value>
+      </Parameter>
+      <Parameter name="UsePaInRst">
+        <Value>false</Value>
+      </Parameter>
+      <Parameter name="UsePaOutClk">
+        <Value>false</Value>
+      </Parameter>
+      <Parameter name="UsePaOutClkEn">
+        <Value>false</Value>
+      </Parameter>
+      <Parameter name="UsePaOutRst">
+        <Value>false</Value>
+      </Parameter>
+    </Instance>
+    <Instance guid="a547aa8b-bb60-439e-bb57-25a6bac7f8a2" name="Dummy_1" component="Dummy_v0_0">
+      <Parameter name="bus_width">
+        <Value>7</Value>
+      </Parameter>
+      <Parameter name="CY_COMMENT">
+        <Value />
+      </Parameter>
+      <Parameter name="CY_CONST_CONFIG">
+        <Value>true</Value>
+      </Parameter>
+      <Parameter name="CY_REMOVE">
+        <Value>false</Value>
+      </Parameter>
+      <Parameter name="CY_SUPPRESS_API_GEN">
+        <Value>false</Value>
+      </Parameter>
+      <Parameter name="INSTANCE_NAME">
+        <Value>Dummy_1</Value>
+      </Parameter>
+    </Instance>
+    <Instance guid="bba3602e-cfea-404c-87c7-41c9124b4ba0" name="and_1" component="and_v1_0">
+      <Parameter name="CY_COMMENT">
+        <Value />
+      </Parameter>
+      <Parameter name="CY_CONST_CONFIG">
+        <Value>true</Value>
+      </Parameter>
+      <Parameter name="CY_REMOVE">
+        <Value>false</Value>
+      </Parameter>
+      <Parameter name="CY_SUPPRESS_API_GEN">
+        <Value>false</Value>
+      </Parameter>
+      <Parameter name="INSTANCE_NAME">
+        <Value>and_1</Value>
+      </Parameter>
+      <Parameter name="NumTerminals">
+        <Value>2</Value>
+      </Parameter>
+      <Parameter name="TerminalWidth">
+        <Value>1</Value>
+      </Parameter>
+    </Instance>
+    <Instance guid="e428e3ee-1934-4534-8e49-d93e18aaabf2" name="Status_Reg_1" component="CyStatusReg_v1_90">
+      <Parameter name="Bit0Mode">
+        <Value>0</Value>
+        <Expression>Transparent</Expression>
+      </Parameter>
+      <Parameter name="Bit1Mode">
+        <Value>0</Value>
+        <Expression>Transparent</Expression>
+      </Parameter>
+      <Parameter name="Bit2Mode">
+        <Value>0</Value>
+        <Expression>Transparent</Expression>
+      </Parameter>
+      <Parameter name="Bit3Mode">
+        <Value>0</Value>
+        <Expression>Transparent</Expression>
+      </Parameter>
+      <Parameter name="Bit4Mode">
+        <Value>0</Value>
+        <Expression>Transparent</Expression>
+      </Parameter>
+      <Parameter name="Bit5Mode">
+        <Value>0</Value>
+        <Expression>Transparent</Expression>
+      </Parameter>
+      <Parameter name="Bit6Mode">
+        <Value>0</Value>
+        <Expression>Transparent</Expression>
+      </Parameter>
+      <Parameter name="Bit7Mode">
+        <Value>0</Value>
+        <Expression>Transparent</Expression>
+      </Parameter>
+      <Parameter name="BusDisplay">
+        <Value>true</Value>
+      </Parameter>
+      <Parameter name="CY_COMMENT">
+        <Value />
+      </Parameter>
+      <Parameter name="CY_CONST_CONFIG">
+        <Value>true</Value>
+      </Parameter>
+      <Parameter name="CY_REMOVE">
+        <Value>false</Value>
+      </Parameter>
+      <Parameter name="CY_SUPPRESS_API_GEN">
+        <Value>false</Value>
+      </Parameter>
+      <Parameter name="INSTANCE_NAME">
+        <Value>Status_Reg_1</Value>
+      </Parameter>
+      <Parameter name="Interrupt">
+        <Value>false</Value>
+      </Parameter>
+      <Parameter name="MaskValue">
+        <Value>0</Value>
+      </Parameter>
+      <Parameter name="NumInputs">
+        <Value>8</Value>
+      </Parameter>
+    </Instance>
+  </Instances>
+  <Signals count="50">
+    <Signal name="mywire_1" type="Digital" terminalCount="2">
+      <Terminal name="Dummy_2.outp[0:0]" type="Instance Digital Output" />
+      <Terminal name="Status_Reg_2.status_0" type="Instance Digital Input" />
+    </Signal>
+    <Signal name="Net_84" type="Digital" terminalCount="2">
+      <Terminal name="Status_Reg_1.clock" type="Instance Digital Input" />
+      <Terminal name="Clock_1.clock_out" type="Instance Digital Output" />
+    </Signal>
+    <Signal name="Net_95" type="Digital" terminalCount="2">
+      <Terminal name="Pin_1.fb_0" type="Instance Digital Output" />
+      <Terminal name="and_1.term1" type="Instance Digital Input" />
+    </Signal>
+    <Signal name="Net_98[7:0]" type="Digital" terminalCount="3">
+      <Terminal name="Control_Reg_1.control_bus[7:0]" type="Instance Digital Output" />
+      <Terminal name="Dummy_1.inp[6:0]" type="Instance Digital Input" />
+      <Terminal name="and_1.term0" type="Instance Digital Input" />
+    </Signal>
+    <Signal name="Net_102[7:0]" type="Digital" terminalCount="3">
+      <Terminal name="and_1.gateOut" type="Instance Digital Output" />
+      <Terminal name="Dummy_1.outp[6:0]" type="Instance Digital Output" />
+      <Terminal name="Status_Reg_1.status_bus[7:0]" type="Instance Digital Input" />
+    </Signal>
+    <Signal name="Net_118" type="Digital" terminalCount="2">
+      <Terminal name="Status_Reg_2.clock" type="Instance Digital Input" />
+      <Terminal name="Clock_2.clock_out" type="Instance Digital Output" />
+    </Signal>
+    <Signal name="Net_236[7:0]" type="Digital" terminalCount="2">
+      <Terminal name="Control_Reg_2.control_bus[7:0]" type="Instance Digital Output" />
+      <Terminal name="Dummy_2.inp[0:0]" type="Instance Digital Input" />
+    </Signal>
+    <Signal name="Net_707" type="Digital" terminalCount="1">
+      <Terminal name="Control_Reg_1.control_1" type="Instance Digital Output" />
+    </Signal>
+    <Signal name="Net_708" type="Digital" terminalCount="1">
+      <Terminal name="Control_Reg_1.control_2" type="Instance Digital Output" />
+    </Signal>
+    <Signal name="Net_709" type="Digital" terminalCount="1">
+      <Terminal name="Control_Reg_1.control_3" type="Instance Digital Output" />
+    </Signal>
+    <Signal name="Net_710" type="Digital" terminalCount="1">
+      <Terminal name="Control_Reg_1.control_0" type="Instance Digital Output" />
+    </Signal>
+    <Signal name="Net_711" type="Digital" terminalCount="1">
+      <Terminal name="Control_Reg_1.control_4" type="Instance Digital Output" />
+    </Signal>
+    <Signal name="Net_712" type="Digital" terminalCount="1">
+      <Terminal name="Control_Reg_1.control_5" type="Instance Digital Output" />
+    </Signal>
+    <Signal name="Net_713" type="Digital" terminalCount="1">
+      <Terminal name="Control_Reg_1.control_6" type="Instance Digital Output" />
+    </Signal>
+    <Signal name="Net_714" type="Digital" terminalCount="1">
+      <Terminal name="Control_Reg_1.control_7" type="Instance Digital Output" />
+    </Signal>
+    <Signal name="Net_715" type="Digital" terminalCount="1">
+      <Terminal name="Control_Reg_1.clock" type="Instance Digital Input" />
+    </Signal>
+    <Signal name="Net_716" type="Digital" terminalCount="1">
+      <Terminal name="Control_Reg_1.reset" type="Instance Digital Input" />
+    </Signal>
+    <Signal name="Net_717" type="Digital" terminalCount="1">
+      <Terminal name="Status_Reg_1.status_0" type="Instance Digital Input" />
+    </Signal>
+    <Signal name="Net_718" type="Digital" terminalCount="1">
+      <Terminal name="Status_Reg_1.status_1" type="Instance Digital Input" />
+    </Signal>
+    <Signal name="Net_719" type="Digital" terminalCount="1">
+      <Terminal name="Status_Reg_1.status_2" type="Instance Digital Input" />
+    </Signal>
+    <Signal name="Net_720" type="Digital" terminalCount="1">
+      <Terminal name="Status_Reg_1.status_3" type="Instance Digital Input" />
+    </Signal>
+    <Signal name="Net_721" type="Digital" terminalCount="1">
+      <Terminal name="Status_Reg_1.status_4" type="Instance Digital Input" />
+    </Signal>
+    <Signal name="Net_722" type="Digital" terminalCount="1">
+      <Terminal name="Status_Reg_1.status_5" type="Instance Digital Input" />
+    </Signal>
+    <Signal name="Net_723" type="Digital" terminalCount="1">
+      <Terminal name="Status_Reg_1.status_6" type="Instance Digital Input" />
+    </Signal>
+    <Signal name="Net_724" type="Digital" terminalCount="1">
+      <Terminal name="Status_Reg_1.status_7" type="Instance Digital Input" />
+    </Signal>
+    <Signal name="Net_725" type="Digital" terminalCount="1">
+      <Terminal name="Status_Reg_1.intr" type="Instance Digital Output" />
+    </Signal>
+    <Signal name="Net_726" type="Digital" terminalCount="1">
+      <Terminal name="Clock_1.dig_domain_out" type="Instance Digital Output" />
+    </Signal>
+    <Signal name="Net_727" type="Digital" terminalCount="1">
+      <Terminal name="Control_Reg_2.control_1" type="Instance Digital Output" />
+    </Signal>
+    <Signal name="Net_728" type="Digital" terminalCount="1">
+      <Terminal name="Control_Reg_2.control_2" type="Instance Digital Output" />
+    </Signal>
+    <Signal name="Net_729" type="Digital" terminalCount="1">
+      <Terminal name="Control_Reg_2.control_3" type="Instance Digital Output" />
+    </Signal>
+    <Signal name="Net_730" type="Digital" terminalCount="1">
+      <Terminal name="Control_Reg_2.control_0" type="Instance Digital Output" />
+    </Signal>
+    <Signal name="Net_731" type="Digital" terminalCount="1">
+      <Terminal name="Control_Reg_2.control_4" type="Instance Digital Output" />
+    </Signal>
+    <Signal name="Net_732" type="Digital" terminalCount="1">
+      <Terminal name="Control_Reg_2.control_5" type="Instance Digital Output" />
+    </Signal>
+    <Signal name="Net_733" type="Digital" terminalCount="1">
+      <Terminal name="Control_Reg_2.control_6" type="Instance Digital Output" />
+    </Signal>
+    <Signal name="Net_734" type="Digital" terminalCount="1">
+      <Terminal name="Control_Reg_2.control_7" type="Instance Digital Output" />
+    </Signal>
+    <Signal name="Net_735" type="Digital" terminalCount="1">
+      <Terminal name="Control_Reg_2.clock" type="Instance Digital Input" />
+    </Signal>
+    <Signal name="Net_736" type="Digital" terminalCount="1">
+      <Terminal name="Control_Reg_2.reset" type="Instance Digital Input" />
+    </Signal>
+    <Signal name="Net_737" type="Digital" terminalCount="1">
+      <Terminal name="Status_Reg_2.status_1" type="Instance Digital Input" />
+    </Signal>
+    <Signal name="Net_738" type="Digital" terminalCount="1">
+      <Terminal name="Status_Reg_2.status_2" type="Instance Digital Input" />
+    </Signal>
+    <Signal name="Net_739" type="Digital" terminalCount="1">
+      <Terminal name="Status_Reg_2.status_3" type="Instance Digital Input" />
+    </Signal>
+    <Signal name="Net_740" type="Digital" terminalCount="1">
+      <Terminal name="Status_Reg_2.status_4" type="Instance Digital Input" />
+    </Signal>
+    <Signal name="Net_741" type="Digital" terminalCount="1">
+      <Terminal name="Status_Reg_2.status_5" type="Instance Digital Input" />
+    </Signal>
+    <Signal name="Net_742" type="Digital" terminalCount="1">
+      <Terminal name="Status_Reg_2.status_6" type="Instance Digital Input" />
+    </Signal>
+    <Signal name="Net_743" type="Digital" terminalCount="1">
+      <Terminal name="Status_Reg_2.status_7" type="Instance Digital Input" />
+    </Signal>
+    <Signal name="Net_744" type="Digital" terminalCount="1">
+      <Terminal name="Status_Reg_2.intr" type="Instance Digital Output" />
+    </Signal>
+    <Signal name="Net_745[7:0]" type="Digital" terminalCount="1">
+      <Terminal name="Status_Reg_2.status_bus[7:0]" type="Instance Digital Input" />
+    </Signal>
+    <Signal name="Net_746" type="Digital" terminalCount="1">
+      <Terminal name="Clock_2.dig_domain_out" type="Instance Digital Output" />
+    </Signal>
+    <Signal name="Net_756[7:0]" type="Digital" terminalCount="1">
+      <Terminal name="BusWidth_1.out8[7:0]" type="Instance Digital Output" />
+    </Signal>
+    <Signal name="Net_757[5:0]" type="Digital" terminalCount="1">
+      <Terminal name="BusWidth_1.out6[5:0]" type="Instance Digital Output" />
+    </Signal>
+    <Signal name="Net_758[3:0]" type="Digital" terminalCount="1">
+      <Terminal name="BusWidth_1.out4[3:0]" type="Instance Digital Output" />
+    </Signal>
+  </Signals>
+  <Properties>
+    <Property name="Doc.CompanyAddr1" />
+    <Property name="Doc.CompanyAddr2" />
+    <Property name="Doc.CompanyAddr3" />
+    <Property name="Doc.CompanyName" />
+    <Property name="Doc.SchematicTitle" />
+  </Properties>
+</Document>

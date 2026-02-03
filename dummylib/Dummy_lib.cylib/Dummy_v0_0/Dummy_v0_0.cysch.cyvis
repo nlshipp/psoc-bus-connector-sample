@@ -1,0 +1,53 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" release="PSoC Creator  4.3" template="Empty (11&quot; x 8.5&quot;)" xmlns="http://cypress.com/xsd/cyvis">
+  <Page index="0" name="Page 1" enabled="true" shapeCount="6">
+    <Terminal shapeName="Shape_1" zorder="0" name="inp[31:0]" type="Schematic Digital Input">
+      <Location x="324" y="288" />
+      <ShapeTags />
+      <Annotation zorder="1">
+        <Location x="300" y="288" />
+        <Text>inp[31:0]</Text>
+        <Vertical value="false" />
+        <TextAlignment value="MiddleRight" />
+      </Annotation>
+    </Terminal>
+    <Terminal shapeName="Shape_2" zorder="2" name="outp[31:0]" type="Schematic Digital Output">
+      <Location x="360" y="288" />
+      <ShapeTags />
+      <Annotation zorder="3">
+        <Location x="384" y="288" />
+        <Text>outp[31:0]</Text>
+        <Vertical value="false" />
+        <TextAlignment value="MiddleLeft" />
+      </Annotation>
+    </Terminal>
+    <Wire shapeName="Shape_9" zorder="4" effectiveName="inp[31:0]" type="Digital">
+      <Point1 x="324" y="288" />
+      <Point2 x="360" y="288" />
+    </Wire>
+    <Line shapeName="Shape_11" zorder="7">
+      <Point x="348" y="348" />
+      <Point x="414" y="300" />
+      <Outline dashStyle="Solid" startCap="Flat" endCap="Flat" lineJoin="Miter" weight="0">
+        <SolidBrush color="0, 0, 255" />
+      </Outline>
+    </Line>
+    <Line shapeName="Shape_12" zorder="8">
+      <Point x="348" y="348" />
+      <Point x="282" y="300" />
+      <Outline dashStyle="Solid" startCap="Flat" endCap="Flat" lineJoin="Miter" weight="0">
+        <SolidBrush color="0, 0, 255" />
+      </Outline>
+    </Line>
+    <Annotation shapeName="Shape_36" zorder="6">
+      <Location x="300.7344" y="348" />
+      <Text><![CDATA[todo: >8  not work unless 32 is set ]]></Text>
+      <Vertical value="false" />
+      <Fill>
+        <SolidBrush color="255, 0, 0" />
+      </Fill>
+      <Font value="Microsoft Sans Serif, 6pt" />
+      <TextAlignment value="TopLeft" />
+    </Annotation>
+  </Page>
+</Document>
